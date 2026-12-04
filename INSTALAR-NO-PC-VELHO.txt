@@ -1,0 +1,42 @@
+COMO INSTALAR O ASSISTENTE NO PC VELHO
+======================================
+
+Requisitos
+- Windows 10 ou 11, 64 bits (Windows 7/8 nao rodam o Node.js atual).
+- Internet.
+- O celular com o WhatsApp do numero do robo (para escanear o QR).
+
+Passo a passo
+1. Instale o Node.js LTS: https://nodejs.org (baixe o instalador do Windows
+   e va clicando em "Next" ate o fim).
+
+2. Copie este .zip para o PC velho e extraia numa pasta fixa,
+   por exemplo C:\Assistente
+
+3. IMPORTANTE: pare o robo no outro computador antes de continuar.
+   Se os dois rodarem ao mesmo tempo, o robo responde duas vezes.
+
+4. De dois cliques em instalar.bat e espere terminar.
+
+5. De dois cliques em iniciar.bat.
+   - Na primeira vez aparece um QR code na janela. No celular do robo:
+     WhatsApp > Aparelhos conectados > Conectar um aparelho.
+   - Quando aparecer "Assistente conectado ao WhatsApp", esta funcionando.
+   - Deixe essa janela aberta (pode minimizar).
+
+6. (Opcional) De dois cliques em iniciar-com-o-windows.bat para o robo
+   ligar sozinho quando o PC ligar.
+
+7. Nas configuracoes de energia do Windows, coloque "Suspender: Nunca",
+   senao o robo para quando o PC dorme.
+
+No celular, apague o aparelho conectado antigo (o do outro computador) em
+Aparelhos conectados, para nao ficar dois.
+
+Se der problema
+- "Node.js nao encontrado": instale o Node.js (passo 1) e reinicie o PC.
+- O robo nao responde: veja se a janela do iniciar.bat esta aberta e sem erro.
+- Erro "API do OpenCode respondeu 401": a configuracao do 9router nao
+  funcionou neste PC. Abra http://localhost:20128 no navegador, entre na conta,
+  crie uma chave de API e coloque no arquivo .env, na linha OPENCODE_API_KEY=
+- Pedir QR de novo: apague a pasta "auth" e rode o iniciar.bat.

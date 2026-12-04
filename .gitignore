@@ -1,0 +1,7 @@
+node_modules/
+.env
+auth/
+data/
+*.zip
+9router-dados/
+*.log

@@ -1,0 +1,19 @@
+{
+  "name": "whatsapp-opencode-bot",
+  "version": "0.1.0",
+  "description": "Bot de teste: lembra conversas de grupos do WhatsApp e encaminha resumos usando a API do OpenCode",
+  "private": true,
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.0",
+    "pino": "^9.5.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
