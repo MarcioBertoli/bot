@@ -109,7 +109,8 @@ copy .env.example .env
 notepad .env
 ```
 
-Preencha `OPENCODE_API_KEY` e `OPENCODE_MODEL` (os outros têm valor padrão).
+Preencha `OPENCODE_API_KEY` (os outros têm valor padrão). Por padrão o assistente usa o
+9router em `http://localhost:20128/v1` com o modelo grátis `oc/deepseek-v4.1-flash-free`.
 
 ```powershell
 npm install
